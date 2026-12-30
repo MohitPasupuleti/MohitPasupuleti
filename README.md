@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fig2-dark.svg">
-  <img src="./assets/fig2-light.svg" alt="Exploded view of the stack: interface (KNOT, RecruitEdge), agent (mandi-mausam, TRIAGE), data (hotel overbooking forecast), test harness (PolicyGuard evals), business case (IIT case studies)." width="100%">
+  <img src="./assets/fig2-light.svg" alt="Exploded view of the stack: interface (RecruitEdge), agent (mandi-mausam, TRIAGE), data (hotel overbooking forecast), test harness (PolicyGuard evals), business case (IIT case studies)." width="100%">
 </picture>
 
 <a href="https://www.linkedin.com/in/mohitpasupuleti/">
